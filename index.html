@@ -324,7 +324,7 @@ var qrcode=(function(){var F=function(u,c){var n=u,a=K[c],r=null,g=0,s=null,h=[]
     ${Z.length?`<section class="stack"><h3>続きから</h3><div class="event-grid">${Se(Z)}</div></section>`:""}
     ${ct.length?`<section class="card stack"><h3 style="margin:0">前に使ったことがある人</h3><p class="faint" style="margin:0">この端末に前のデータがあります。このまま開けます${y?`(人の追加は${At}人まで)`:""}。</p><div class="event-grid">${Se(ct)}</div>
       <p class="faint" style="margin:0"><b>引き継ぎ方:</b>前に使った端末で ①「ログイン・新規登録」でアカウントを作る ②ログインする ③ホームの下の「アカウントに取り込む」を押す。これで、ほかの端末からも見られて、制限なく使えます。元のデータは消えません。</p></section>`:""}
-    ${$e()}${ue()}`}const p=t.filter(K),v=p.length?t.filter(I=>!K(I)):t;return`${st()}<div class="home-head"><h2 class="home-title">何を作りますか？</h2></div>
+    ${$e()}${ue()}`}const p=t.filter(K),v=p.length?t.filter(I=>!K(I)):t;return`${me()}${st()}<div class="home-head"><h2 class="home-title">何を作りますか？</h2></div>
     ${a}
     <div class="samples faint"><span class="samples-h">見てみたいとき</span><div class="samples-row"><b>練習試合の見本</b><button class="link-btn" data-action="sample" data-type="practice64">64人・名簿だけ</button><button class="link-btn" data-action="sample" data-type="demo">64人・結果入り(成績の見え方を見る)</button></div><div class="samples-row"><b>大会運営の見本</b><button class="link-btn" data-action="sample-taikai">男子シングルス32人・女子ダブルス16組・男子団体8校(結果入り)</button></div></div>
     ${C.rosterHomeCard?C.rosterHomeCard():""}${lt()}${C.coachHomeHTML?C.coachHomeHTML():""}
