@@ -1,12 +1,12 @@
 <!doctype html><meta charset="utf-8"><title>確認用(本番ではない)</title><body style="margin:0;display:flex;gap:12px;align-items:flex-start">
-<iframe src="index.html" style="width:390px;height:1700px;border:1px solid #999"></iframe>
-<iframe src="index.html" style="width:360px;height:1700px;border:1px solid #999"></iframe>
+<iframe src="index.html" style="width:390px;height:880px;border:1px solid #999"></iframe>
+<iframe src="index.html" style="width:360px;height:880px;border:1px solid #999"></iframe>
 <script>
 // 確認用: 端末に保存された1つ目の練習試合の「成績 → 相手のランク別」を開く(読むだけ・保存しない)
 document.querySelectorAll("iframe").forEach((f) => f.addEventListener("load", () => setTimeout(() => {
   const w = f.contentWindow, b = w.document.querySelector('[data-action="open-event"]');
   if (!b) return; b.click();
-  setTimeout(() => { w.App.ui.tab = "pstats"; w.App.ui.pView = "rankvs"; w.App.render(); }, 400);
+  setTimeout(() => { w.App.ui.tab = "pstats"; w.App.ui.pView = "rankvs"; w.App.render(); setTimeout(() => { const t = w.document.querySelector(".rv-kind"); t && t.scrollIntoView(); }, 300); }, 400);
 }, 800)));
 </script>
 </body>
